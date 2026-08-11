@@ -13,7 +13,7 @@ function Navbar() {
 
           {/* Srushti Technologies Logo */}
           <img
-            src="/src/assets/logo.jpeg"
+            src="/logo.jpeg"
             alt="Srushti Technologies"
             className="brand-logo"
           />
