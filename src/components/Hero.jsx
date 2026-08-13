@@ -29,7 +29,7 @@ function Hero() {
           </p>
 
           <div className="hero-buttons">
-            <a href="#register" className="btn btn-primary">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSchkcmS5Rs7ZlBkUMQK_ZEZ59B0CmSINr63cjDJIm7EaOTCwQ/viewform?usp=header" className="btn btn-primary">
               Register Now <span>→</span>
             </a>
 

@@ -10,7 +10,7 @@ import Judging from "./components/Judging";
 import Rewards from "./components/Rewards";
 import FAQ from "./components/FAQ";
 import Contact from "./components/Contact";
-import Registration from "./components/Registration";
+
 import Footer from "./components/Footer";
 
 
@@ -31,7 +31,7 @@ function App() {
         <Rewards />
         <FAQ />
 
-        <Registration />
+        
 
         <Contact />
       </main>

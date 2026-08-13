@@ -84,7 +84,7 @@ function Countdown() {
 
           </div>
 
-          <a href="#register" className="countdown-button">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSchkcmS5Rs7ZlBkUMQK_ZEZ59B0CmSINr63cjDJIm7EaOTCwQ/viewform?usp=header" className="countdown-button">
             Register Now →
           </a>
 
